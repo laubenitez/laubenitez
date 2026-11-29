@@ -19,7 +19,7 @@
 
 <p align="center">
   Me encanta trabajar en la parte visual: cuidar los detalles, la estética y cómo se siente una interfaz al usarla. <br/>
-  A la vez, estoy abierta a asumir cualquier reto que me pidan —desde lógica y backend hasta datos o nuevas tecnologías— porque de eso se trata el software: seguir aprendiendo y avanzando.
+  A la vez, estoy abierta a asumir cualquier reto que me pidan —desde lógica y backend hasta datos, pruebas o nuevas tecnologías— porque de eso se trata el software: seguir aprendiendo y avanzando.
 </p>
 
 <div align="center">
@@ -39,25 +39,34 @@
 
 <div align="center">
 
-#### 🎨 Visual, Diseño & Frontend
+#### 🎨 Visual, Diseño, Frontend & Mobile
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma&perline=7" alt="Stack visual y frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,flutter,dart,figma&perline=7" alt="Stack visual, frontend y mobile" />
 </a>
 <img src="./images/canva.png" alt="Canva" width="48" height="48" />
 
 #### ⚙️ Backend & Lógica
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nodejs,py,express,java&perline=7" alt="Stack backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,py,django,java&perline=7" alt="Stack backend" />
 </a>
 
 #### 🗄️ Bases de Datos
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=7" alt="Bases de datos" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&perline=7" alt="Bases de datos" />
 </a>
 
-#### 🛠️ Entorno, Control & Organización
+#### 🧪 Pruebas / Testing
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,notion&perline=7" alt="Herramientas y organización" />
+  <img src="https://skillicons.dev/icons?i=pytest&perline=7" alt="PyTest" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/OWASP_ZAP-00549F?style=for-the-badge&logo=owasp&logoColor=white" height="30" alt="OWASP ZAP" />
+<img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" height="30" alt="Apache JMeter" />
+<img src="https://img.shields.io/badge/SuperTest-EC4899?style=for-the-badge&logo=testinglibrary&logoColor=white" height="30" alt="SuperTest" />
+
+#### 🛠️ Entorno, Control, APIs & Organización
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,notion&perline=7" alt="Herramientas, APIs y organización" />
 </a>
 
 </div>
