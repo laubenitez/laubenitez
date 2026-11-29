@@ -7,14 +7,14 @@
 
 <!-- TÍTULO CON GOOGLE FONT: MS MADI -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=48&pause=1000&color=F472B6&center=true&vCenter=true&width=600&height=80&lines=¡Hola!+Bienvenidos+a+mi+perfil;Creatividad+visual+%26+Código" alt="Título Ms Madi" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=48&pause=1000&color=F472B6&center=true&vCenter=true&width=600&height=80&lines=%C2%A1Hola!+Bienvenidos+a+mi+perfil;Creatividad+visual+%26+C%C3%B3digo" alt="Título Ms Madi" />
 </div>
 
 ---
 
 <!-- SECCIÓN SOBRE MÍ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=400&height=60&lines=Sobre+mí" alt="Sobre mí" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=400&height=60&lines=Sobre+m%C3%AD" alt="Sobre mí" />
 </div>
 
 <p align="center">
@@ -36,31 +36,27 @@
 
 <div align="center">
 
-#### 🎨 Visual & Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+#### 🎨 Visual, Diseño & Frontend
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma&perline=7" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" height="32" />
 
 #### ⚙️ Backend & Lógica
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,py,express,java&perline=7" />
+</a>
 
 #### 🗄️ Bases de Datos
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=7" />
+</a>
 
-#### 🛠️ Control de Versiones & Entorno
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+#### 🛠️ Entorno, Control & Organización
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,notion&perline=7" />
+</a>
 
 </div>
 
@@ -68,7 +64,7 @@
 
 <!-- TARJETA GENERAL DE ESTADÍSTICAS -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=450&height=60&lines=Estadísticas" alt="Estadísticas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=450&height=60&lines=Estad%C3%ADsticas" alt="Estadísticas" />
 </div>
 
 <div align="center">
