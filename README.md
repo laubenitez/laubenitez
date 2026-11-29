@@ -5,77 +5,79 @@
 
 <br/>
 
-<!-- TÍTULO CON GOOGLE FONT: MS MADI -->
+<!-- TÍTULO PRINCIPAL ESTÁTICO EN MS MADI -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=48&pause=1000&color=F472B6&center=true&vCenter=true&width=600&height=80&lines=%C2%A1Hola!+Bienvenidos+a+mi+perfil;Creatividad+visual+%26+C%C3%B3digo" alt="Título Ms Madi" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,26&height=120&section=header&text=%C2%A1Hola!%20Soy%20Laura&fontSize=42&fontAlignY=38&fontColor=fbcfe8&desc=Creatividad%20visual%20%26%20aprendizaje%20continuo&descAlignY=65&descColor=f472b6&font=Ms%20Madi" alt="¡Hola! Soy Laura" width="100%" />
 </div>
 
 ---
 
 <!-- SECCIÓN SOBRE MÍ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=400&height=60&lines=Sobre+m%C3%AD" alt="Sobre mí" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=44&pause=1000000&color=F472B6&center=true&vCenter=true&width=420&height=65&lines=Sobre+m%C3%AD" alt="Sobre mí" />
 </div>
 
 <p align="center">
-  Disfruto mucho trabajar en la parte visual: dar vida a interfaces limpias, cuidadas y agradables de usar. <br/>
-  A la vez, me encanta asumir cualquier reto que me pidan —desde lógica y backend hasta datos o nuevas herramientas— porque creo que de eso se trata el software: seguir aprendiendo, adaptándose y avanzando.
+  Me encanta trabajar en la parte visual: cuidar los detalles, la estética y cómo se siente una interfaz al usarla. <br/>
+  A la vez, estoy abierta a asumir cualquier reto que me pidan —desde lógica y backend hasta datos o nuevas tecnologías— porque de eso se trata el software: seguir aprendiendo y avanzando.
 </p>
 
-* 🎨 **Lo que más disfruto:** El detalle visual, el diseño de interfaces y cómo se siente un producto al usarlo.
-* 🌱 **Mentalidad:** Abierta a explorar cualquier área del stack para seguir creciendo y ampliar mi visión.
-* 👯 **Colaboración:** Siempre lista para construir proyectos donde la creatividad y el código sumen.
-* ⚡ **Enfoque:** Aprender haciendo, resolver problemas y avanzar un paso más cada día.
+<div align="center">
+
+| ✨ Enfoque | 🌱 Mentalidad | 🚀 Movimiento |
+| :--- | :--- | :--- |
+| Diseño visual e interfaces cuidadas | Abierta a todo el stack y nuevos retos | Aprender, construir y avanzar cada día |
+
+</div>
 
 ---
 
 <!-- SECCIÓN DE HERRAMIENTAS / TECH STACK -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=450&height=60&lines=Mis+Herramientas" alt="Mis Herramientas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=44&pause=1000000&color=F472B6&center=true&vCenter=true&width=460&height=65&lines=Mis+Herramientas" alt="Mis Herramientas" />
 </div>
 
 <div align="center">
 
 #### 🎨 Visual, Diseño & Frontend
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,figma&perline=7" alt="Stack visual y frontend" />
 </a>
-<br/>
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" height="32" />
+<img src="./images/canva.png" alt="Canva" width="48" height="48" />
 
 #### ⚙️ Backend & Lógica
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nodejs,py,express,java&perline=7" />
+  <img src="https://skillicons.dev/icons?i=nodejs,py,express,java&perline=7" alt="Stack backend" />
 </a>
 
 #### 🗄️ Bases de Datos
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=7" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=7" alt="Bases de datos" />
 </a>
 
 #### 🛠️ Entorno, Control & Organización
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,notion&perline=7" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,notion&perline=7" alt="Herramientas y organización" />
 </a>
 
 </div>
 
 ---
 
-<!-- TARJETA GENERAL DE ESTADÍSTICAS -->
+<!-- TARJETA GENERAL DE ESTADÍSTICAS EN TONOS ROSADOS -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=450&height=60&lines=Estad%C3%ADsticas" alt="Estadísticas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=44&pause=1000000&color=F472B6&center=true&vCenter=true&width=450&height=65&lines=Estad%C3%ADsticas" alt="Estadísticas" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=laubenitez&theme=vue" width="100%" alt="Estadísticas generales de GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=laubenitez&bg_color=1a0b14&title_color=f472b6&text_color=fbcfe8&icon_color=ec4899&border_color=831843" width="100%" alt="Estadísticas generales de GitHub en rosa" />
 </div>
 
 ---
 
 <!-- CONTRIBUCIONES EN FORMATO JUEGO -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=36&pause=1000&color=EC4899&center=true&vCenter=true&width=500&height=60&lines=Mis+Contribuciones" alt="Mis Contribuciones" />
+  <img src="https://readme-typing-svg.demolab.com?font=Ms+Madi&size=44&pause=1000000&color=F472B6&center=true&vCenter=true&width=500&height=65&lines=Mis+Contribuciones" alt="Mis Contribuciones" />
 </div>
 
 <div align="center">
