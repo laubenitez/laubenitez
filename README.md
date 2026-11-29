@@ -3,13 +3,6 @@
   <img src="./images/banner.png" alt="Banner de perfil" width="100%" />
 </div>
 
-<br/>
-
-<!-- TÍTULO PRINCIPAL ESTÁTICO EN MS MADI -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,26&height=120&section=header&text=%C2%A1Hola!%20Soy%20Laura&fontSize=42&fontAlignY=38&fontColor=fbcfe8&desc=Creatividad%20visual%20%26%20aprendizaje%20continuo&descAlignY=65&descColor=f472b6&font=Ms%20Madi" alt="¡Hola! Soy Laura" width="100%" />
-</div>
-
 ---
 
 <!-- SECCIÓN SOBRE MÍ -->
@@ -59,10 +52,9 @@
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=pytest&perline=7" alt="PyTest" />
 </a>
-<br/>
-<img src="https://img.shields.io/badge/OWASP_ZAP-00549F?style=for-the-badge&logo=owasp&logoColor=white" height="30" alt="OWASP ZAP" />
-<img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" height="30" alt="Apache JMeter" />
-<img src="https://img.shields.io/badge/SuperTest-EC4899?style=for-the-badge&logo=testinglibrary&logoColor=white" height="30" alt="SuperTest" />
+<img src="./images/zap.png" alt="OWASP ZAP" width="48" height="48" />
+<img src="./images/jmeter.png" alt="Apache JMeter" width="48" height="48" />
+<img src="./images/supertest.png" alt="SuperTest" width="48" height="48" />
 
 #### 🛠️ Entorno, Control, APIs & Organización
 <a href="https://skillicons.dev">
